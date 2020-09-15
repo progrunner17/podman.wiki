@@ -6,3 +6,4 @@
   - $GOPATH/src/github.com/containers/libpod で開発すること
   - podmanディレクトリを使ったらエラーになったため
   - どこかでgo modulesを使うようになっているはず
+- 自分の開発はdevブランチ
